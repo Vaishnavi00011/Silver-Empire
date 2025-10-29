@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import Header from "../Components/Header";
 import Footer from "../Components/Footer";
 import axios from "axios";
+import CollectionBanner from "../assets/Images/Beige Minimalist Mother's Day Sale Promotional Banner.webp"
 
 const filterOptions = {
   "Product type": ["Ring", "Earring", "Necklace", "Bracelet"],
@@ -56,9 +57,14 @@ const Collection = () => {
       <Header />
 
       {/* Banner */}
-      <div className="w-full h-48 sm:h-72 md:h-96 lg:h-[450px] relative overflow-hidden rounded-b-3xl flex items-center justify-center bg-gray-100">
-        <span className="text-gray-400 text-sm sm:text-base">Collection Banner Placeholder</span>
-      </div>
+      <div className="w-full h-48 sm:h-72 md:h-96 lg:h-[450px] relative overflow-hidden rounded-b-3xl bg-gray-100 flex items-center justify-center">
+  <img
+    src={CollectionBanner}
+    alt="Collection Banner"
+    className="w-full h-full object-cover object-center"
+  />
+</div>
+
 
       {/* Filter Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 mb-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 bg-white rounded-lg shadow-sm">

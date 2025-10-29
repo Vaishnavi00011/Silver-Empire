@@ -5,7 +5,7 @@ import Header from "../Components/Header";
 import Footer from "../Components/Footer";
 import banner from "../assets/Images/jewellry proposal_20250926_223349_0000.png";
 import { Link } from "react-router-dom";
-
+import RingBanner from "../assets/Images/Grey Elegant Diamond Ring Sale Banner.webp"
 const filterOptions = {
   "Product type": ["Ring", "Earring", "Necklace", "Bracelet"],
   Price: ["Under ₹2,000", "₹2,000 - ₹3,000", "Above ₹3,000"],
@@ -57,7 +57,7 @@ const RingsCollection = () => {
       {/* Banner */}
       <div className="w-full h-48 sm:h-72 md:h-96 lg:h-[450px] relative overflow-hidden rounded-b-3xl">
         <img
-          src=""
+          src={RingBanner}
           alt="Jewellery Banner"
           className="w-full h-full object-cover"
         />

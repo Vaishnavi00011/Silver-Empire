@@ -81,7 +81,7 @@ const OccasionPage = () => {
         </motion.div>
 
         {/* Daily Wear Section */}
-        <Link to={"/daily-wear"}>
+        <Link to={"/collection/dailywear"}>
         <motion.div
           className="relative w-full h-[60vh] sm:h-[70vh] md:h-[90vh] rounded-2xl overflow-hidden group cursor-pointer"
           initial={{ x: "100%", opacity: 0 }}

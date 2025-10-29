@@ -224,19 +224,7 @@ const MobileSearchOverlay = ({ isSearchOpen, setIsSearchOpen }) => {
     if (product.type === 'view_all') {
       navigate(`/search?query=${encodeURIComponent(product.name)}`);
     } else {
-      // Assuming 'product.category' holds the category ID for navigation
-      // If product doesn't have a category ID, you might need a different route or data structure.
-      // Based on the desktop search logic, this seems to be for navigating to a category page,
-      // but the data structure in the desktop component uses `product.category` which isn't present
-      // in the example payload. Sticking to the original code's logic for now:
-      // navigate(`/collection/${product.category}`); 
-      // A more robust implementation might navigate to the product detail page:
-      // navigate(`/product/${product.id}`);
-      
-      // Let's use the safer one from the mobile menu itself, which is a collection page.
-      // Since the product object has `category_name`, we'll need the category ID for the route, 
-      // which is typically part of the product object in the actual API response.
-      // For now, let's navigate to a general search result page if no category ID is present on the product.
+     
        if(product.category) {
            navigate(`/collection/${product.category}`);
        } else {
@@ -548,14 +536,14 @@ const Header = () => {
                 </div>
               </Link>
 
-              <Link to={'collection/bracelets'}>
+              <Link to={'/collection/bracelets'}>
                 <div className="flex items-center space-x-1.5 text-sm font-medium hover:text-gray-300 cursor-pointer">
                   <Sparkles className="w-4 h-4" />
                   <span>Bracelets</span>
                 </div>
               </Link>
 
-              <Link to={'/daily-wear'}>
+              <Link to={'/collection/dailywear'}>
                 <div className="flex items-center space-x-1.5 text-sm font-medium hover:text-gray-300 cursor-pointer">
                   <Clock className="w-4 h-4" />
                   <span>Daily wear</span>
